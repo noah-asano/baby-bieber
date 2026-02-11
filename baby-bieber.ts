@@ -1,3 +1,6 @@
+// The problem with searching for the whole word baby in a string is that
+// baby may be a substring such as in babylon or babysit
+
 const bieberBaby = [
   'Oh-ooh-whoa-oh-oh-oh-oh',
   'Oh-ooh-whoa-oh-oh-oh-oh',
