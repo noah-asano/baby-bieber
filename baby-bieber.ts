@@ -1,5 +1,5 @@
 // The problem with searching for the whole word baby in a string is that
-// baby may be a substring such as in babylon or babysit
+// like may be a substring such as in likely
 
 const bieberBaby = [
   'Oh-ooh-whoa-oh-oh-oh-oh',
@@ -65,15 +65,15 @@ const bieberBaby = [
   "I'm gone",
 ];
 
-function hasBaby(lyrics: string[]): boolean {
-  return lyrics.some(line => /\bbaby\b/i.test(line));
+function hasLike(lyrics: string[]): boolean {
+  return lyrics.some(line => /\blike\b/i.test(line));
 }
 
-function numBabies(lyrics: string[]): number {
+function numLikes(lyrics: string[]): number {
   let count = 0;
 
   for (const line of lyrics) {
-    const matches = line.match(/\bbaby\b/gi);
+    const matches = line.match(/\blike\b/gi);
     if (matches) {
       count += matches.length;
     }
@@ -82,6 +82,6 @@ function numBabies(lyrics: string[]): number {
   return count;
 }
 
-console.log(hasBaby(bieberBaby));
-console.log(hasBaby(bieberBaby.slice(0, 4)));
-console.log(numBabies(bieberBaby));
+console.log(hasLike(bieberBaby));
+console.log(hasLike(bieberBaby.slice(0, 4)));
+console.log(numLikes(bieberBaby));

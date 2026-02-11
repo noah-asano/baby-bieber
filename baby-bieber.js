@@ -1,3 +1,5 @@
+// The problem with searching for the whole word baby in a string is that
+// like may be a substring such as in likely
 var bieberBaby = [
     'Oh-ooh-whoa-oh-oh-oh-oh',
     'Oh-ooh-whoa-oh-oh-oh-oh',
@@ -61,20 +63,20 @@ var bieberBaby = [
     "Now, I'm all gone (gone, gone, gone)",
     "I'm gone",
 ];
-function hasBaby(lyrics) {
-    return lyrics.some(function (line) { return /\bbaby\b/i.test(line); });
+function hasLike(lyrics) {
+    return lyrics.some(function (line) { return /\blike\b/i.test(line); });
 }
-function numBabies(lyrics) {
+function numLikes(lyrics) {
     var count = 0;
     for (var _i = 0, lyrics_1 = lyrics; _i < lyrics_1.length; _i++) {
         var line = lyrics_1[_i];
-        var matches = line.match(/\bbaby\b/gi);
+        var matches = line.match(/\blike\b/gi);
         if (matches) {
             count += matches.length;
         }
     }
     return count;
 }
-console.log(hasBaby(bieberBaby));
-console.log(hasBaby(bieberBaby.slice(0, 4)));
-console.log(numBabies(bieberBaby));
+console.log(hasLike(bieberBaby));
+console.log(hasLike(bieberBaby.slice(0, 4)));
+console.log(numLikes(bieberBaby));
